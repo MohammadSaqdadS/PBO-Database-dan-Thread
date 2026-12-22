@@ -86,19 +86,19 @@ Format tanggal: `yyyy-MM-dd HH:mm:ss`. Kolom yang dikosongkan disimpan sebagai `
 
 **1. Tampilan awal.** Data pembayaran dari database tampil di tabel.
 
-![Tampilan awal](screenshots/01-tampilan-awal.png)
+![Tampilan awal](screenshots/Screenshot_2026-12-22_165934.png)
 
 **2. Menambah data (BYR011).** Data baru muncul di tabel dan status berubah menjadi "Selesai".
 
-![BYR011 ditambahkan](screenshots/02-data-byr011-ditambahkan.png)
+![BYR011 ditambahkan](screenshots/Screenshot_2026-12-22_170420.png)
 
 **3. Mengisi form untuk data berikutnya (BYR012).**
 
-![Form BYR012 diisi](screenshots/03-form-byr012-diisi.png)
+![Form BYR012 diisi](screenshots/Screenshot_2026-12-22_170516.png)
 
 **4. Setelah klik Tambah.** Data BYR012 masuk ke tabel.
 
-![BYR012 ditambahkan](screenshots/04-data-byr012-ditambahkan.png)
+![BYR012 ditambahkan](screenshots/Screenshot_2026-12-22_170535.png)
 
 ## Masalah Umum
 
