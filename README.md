@@ -82,6 +82,24 @@ Catatan: `PembayaranDAO` tidak memiliki method `main`, sehingga tidak dijalankan
 
 Format tanggal: `yyyy-MM-dd HH:mm:ss`. Kolom yang dikosongkan disimpan sebagai `NULL`.
 
+## Screenshot
+
+**1. Tampilan awal.** Data pembayaran dari database tampil di tabel.
+
+![Tampilan awal](screenshots/01-tampilan-awal.png)
+
+**2. Menambah data (BYR011).** Data baru muncul di tabel dan status berubah menjadi "Selesai".
+
+![BYR011 ditambahkan](screenshots/02-data-byr011-ditambahkan.png)
+
+**3. Mengisi form untuk data berikutnya (BYR012).**
+
+![Form BYR012 diisi](screenshots/03-form-byr012-diisi.png)
+
+**4. Setelah klik Tambah.** Data BYR012 masuk ke tabel.
+
+![BYR012 ditambahkan](screenshots/04-data-byr012-ditambahkan.png)
+
 ## Masalah Umum
 
 | Pesan | Penyebab dan solusi |
